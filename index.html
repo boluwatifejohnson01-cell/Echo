@@ -9,9 +9,9 @@
       @import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
     </style>
   </head>
-  <body class="w-[375px] m-auto md:w-[1440px]">
+  <body class="max-w-[375px] m-auto md:max-w-[1440px]">
     <nav
-      class="w-[375px] flex items-center justify-between bg-[#FCFFFD] border border-[0.5px] border-[#A4A7AE] pt-[36px] pb-[10px] px-[20px] md:w-[1440px] md:px-[100px] md:py-[16px]"
+      class="max-w-[375px] flex items-center justify-between bg-[#FCFFFD] border border-[0.5px] border-[#A4A7AE] pt-[36px] pb-[10px] px-[20px] md:max-w-[1440px] md:w-full md:px-[100px] md:py-[16px] md:fixed md:z-4"
     >
       <img src="/mainlogo.png" alt="" class="md:hidden" />
 
@@ -61,7 +61,7 @@
     </nav>
 
     <header
-      class="h-[500px] flex items-center justify-center relative px-[20px] md:w-[1440px] md:h-[681px] md:justify-start md:ps-[80px] md:pt-[220px]"
+      class="max-w-[375px] h-[500px] flex items-center justify-center relative px-[20px] md:max-w-[1440px] md:w-full md:h-[681px] md:justify-start md:ps-[80px] md:pt-[220px]"
     >
       <img
         src="/background.png"
@@ -78,11 +78,11 @@
       <img
         src="/messages-square.png"
         alt=""
-        class="hidden md:block absolute z-2 bottom-[-295px] right-[50px]"
+        class="hidden md:block fixed z-5 bottom-[0px] right-[50px]"
       />
 
       <div
-        class="relative z-2 flex flex-col gap-[23px] md:items-start md:gap-[24px] md:w-[785px]"
+        class="relative z-2 flex flex-col gap-[23px] md:items-start md:gap-[24px] md:max-w-[785px] md:w-full"
       >
         <h1
           class="text-[30px] font-bold text-[#DDFDE4] font-[Raleway] leading-[38px] text-center md:text-[60px] md:text-left md:leading-[80px]"
@@ -114,7 +114,7 @@
     </header>
 
     <section
-      class="flex justify-center items-center px-[20px] py-[30px] md:w-[1440px] md:pt-[280px]"
+      class="max-w-[375px] flex justify-center items-center px-[20px] py-[30px] md:max-w-[1440px] md:w-full md:pt-[280px]"
     >
       <div class="flex flex-col gap-[20px]">
         <div class="flex flex-col items-center gap-[30px]">
@@ -207,7 +207,7 @@
     </section>
 
     <section
-      class="bg-[#D7FFE0] flex flex-col gap-[39px] py-[40px] px-[20px] items-center justify-center md:w-[1440px] md:bg-[transparent]"
+      class="w-[375px] bg-[#D7FFE0] flex flex-col gap-[39px] py-[40px] px-[20px] items-center justify-center md:w-[1440px] md:w-full md:bg-[transparent]"
     >
       <div class="flex flex-col gap-[20px]">
         <div class="flex flex-col gap-[30px]">
@@ -292,7 +292,7 @@
       <hr class="md:hidden w-[200px] border-[#D8D8D8D8]" />
 
       <div
-        class="flex flex-col items-center gap-[30px] w-[335px] h-[151px] relative overflow-hidden md:w-[1440px]"
+        class="flex flex-col items-center gap-[30px] max-w-[335px] h-[151px] relative overflow-hidden md:max-w-[1440px] md:w-full"
       >
         <h5
           class="text-[14px] font-bold text-[#252B37] font-[Raleway] text-center md:text-[16px] md:tracking-[6%]"
@@ -407,7 +407,7 @@
       </div>
     </section>
 
-    <section class="pb-[50px] md:w-[1440px]">
+    <section class="max-w-[375px] pb-[50px] md:max-w-[1440px] md:w-full">
       <div
         class="m-auto w-[335px] bg-[#252B37] rounded-[27px] py-[31px] flex flex-col gap-[16px] items-center px-[20px] md:w-[1240px] md:h-[403px] md:items-start md:pt-[42px] md:ps-[47px] md:flex-row md:items-end md:relative"
       >
@@ -441,7 +441,7 @@
     </section>
 
     <footer
-      class="bg-[#181D27] flex flex-col items-center justify-center gap-[22px] py-[40px] px-[20px] md:flex-row-reverse md:justify-between"
+      class="max-w-[375px] bg-[#181D27] flex flex-col items-center justify-center gap-[22px] py-[40px] px-[20px] md:max-w-[1440px] md:flex-row-reverse md:justify-between"
     >
       <div class="flex items-center gap-[16px] md:pe-[110px]">
         <img src="/Facebook.png" alt="" />
